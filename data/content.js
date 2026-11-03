@@ -40,7 +40,7 @@ window.SITE = {
   },
 
   /* Headline numbers in the Impact section (from the CV, January 2026). Update as they change. */
-  impact: {"papers": "212", "citations": "21,314", "hindex": "76", "asOf": "October 2026", "note": "Citations and h-index from Google Scholar, October 2026; number of papers from the CV, January 2026."},
+  impact: {"papers": "212", "citations": "21,334", "hindex": "76", "asOf": "November 2026", "note": "Citations and h-index from Google Scholar, November 2026; number of papers from the CV, January 2026."},
 
   /* JOURNAL AND BOOK COVERS: file is in covers/. link (optional) opens the article. */
   covers: [
@@ -467,8 +467,8 @@ window.SITE = {
 
   /* TEACHING (from the CV). */
   courses: [
-    {"number": "BZ 350", "title": "Molecular Genetics", "level": "Undergraduate, 4 credits, 140 to 200 students", "terms": "Co-taught nearly every semester, 1992–2026"},
-    {"number": "BZ 570", "title": "Molecular Aspects of Plant Development", "level": "Graduate, 3 credits", "terms": "Developed and taught/co-taught every other year, 1994–2024"},
+    {"number": "BZ 350", "title": "Molecular Genetics", "level": "Undergraduate, 4 credits, 140 to 200 students", "terms": "Co-taught nearly every semester, 1992–present"},
+    {"number": "BZ 570", "title": "Molecular Aspects of Plant Development", "level": "Graduate, 3 credits", "terms": "Developed and taught/co-taught every other year, 1994–present"},
     {"number": "CM 501", "title": "Advanced Cell Biology", "level": "Graduate, team-taught", "terms": "1999–2005"},
     {"number": "BY 103", "title": "Biology of Organisms", "level": "Undergraduate, 250 students", "terms": "1998–1999"},
     {"number": "BZCC 192", "title": "First Year Seminar in Life Science", "level": "Undergraduate", "terms": "2001"},
