@@ -40,7 +40,7 @@ window.SITE = {
   },
 
   /* Headline numbers in the Impact section (from the CV, January 2026). Update as they change. */
-  impact: {"papers": "212", "citations": "21,334", "hindex": "76", "asOf": "November 2026", "note": "Citations and h-index from Google Scholar, November 2026; number of papers from the CV, January 2026."},
+  impact: {"papers": "212", "citations": "21,447", "hindex": "76", "asOf": "December 2026", "note": "Citations and h-index from Google Scholar, December 2026; number of papers from the CV, January 2026."},
 
   /* JOURNAL AND BOOK COVERS: file is in covers/. link (optional) opens the article. */
   covers: [
@@ -519,7 +519,6 @@ window.SITE = {
       {"org": "A. Srividya", "role": "Ph.D. committee member, Biotechnology, National Institute of Technology, India", "years": "2025"},
       {"org": "Joy Amajioyi", "role": "Ph.D. committee member, Horticulture", "years": "2024–2025"},
       {"org": "Kamal Neupane", "role": "Ph.D. committee member, Agricultural Biology", "years": "2024–present"},
-      {"org": "Ryan Lonergan", "role": "M.S. committee member, Biology", "years": "2026–present"},
       {"org": "Bladimir X. Rodriguez H.", "role": "M.S. committee member, Agricultural Biology", "years": "2024–2026"},
       {"org": "Henry Millard", "role": "M.S. committee member, Biology", "years": "2024–present"},
       {"org": "Saeideh Fathi Moghanloo", "role": "Ph.D. advisor, Biology", "years": "2023–present"},
