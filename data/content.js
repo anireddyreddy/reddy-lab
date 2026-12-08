@@ -40,7 +40,7 @@ window.SITE = {
   },
 
   /* Headline numbers in the Impact section (from the CV, January 2026). Update as they change. */
-  impact: {"papers": "212", "citations": "21,447", "hindex": "76", "asOf": "December 2026", "note": "Citations and h-index from Google Scholar, December 2026; number of papers from the CV, January 2026."},
+  impact: {"papers": "212", "citations": "21,480", "hindex": "76", "asOf": "December 2026", "note": "Citations and h-index from Google Scholar, December 2026; number of papers from the CV, January 2026."},
 
   /* JOURNAL AND BOOK COVERS: file is in covers/. link (optional) opens the article. */
   covers: [
